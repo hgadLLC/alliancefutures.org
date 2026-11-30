@@ -7,6 +7,7 @@ title: "Adeang Takes the Long March &mdash; Last Week in the Pacific"
 description: "Naoero President David Adeang unveils a traditional Chinese medicine training centre in Shaanxi, lays a flower basket at the Mausoleum of the Yellow Emperor, and tours CCP revolutionary sites and Xi Jinping&rsquo;s former village; Solomon Islands party representatives ask the CCP International Liaison Department for help building local party structures. November 9 to November 15, 2026."
 pdf: /embassy-monitors/pdfs/embassy-monitor-week-40.pdf
 prev_week: 39
+next_week: 41
 authors: [jonah-bock]
 categories: [embassies-monitor]
 featured: false
