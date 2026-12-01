@@ -603,6 +603,20 @@
 # ----- Southern Signals (commentary series — Andrew Horton, Marc Ablong) -----
 
 - type: commentary
+  title: "The Vanished Rear"
+  outlet: Southern Signals
+  date: 2026-11-23
+  url: our-work/commentary/the-vanished-rear.html
+  authors: [andrew-horton]
+  category: commentary
+  product_type: Southern Signals
+  series: Southern Signals
+  tag_class: is-southern-signals
+  region: Global
+  image: our-work/commentary/images/the-vanished-rear-hero.jpg
+  excerpt: "The vanished rear &mdash; why the signature weapons of the AI age are built to interrupt, why preparation is deterrence by denial, and why allies need a fourteen-day standard for the systems families depend on."
+
+- type: commentary
   title: "Who Controls Trust?"
   outlet: Southern Signals
   date: 2026-10-26

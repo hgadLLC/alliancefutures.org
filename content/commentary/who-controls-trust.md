@@ -17,6 +17,7 @@ author_bio: |
   Andrew is a technology founder, strategic advisor, and experienced Board Chair operating at the intersection of emerging technology and geopolitics. He writes the <em>Southern Signals</em> series for TAFI.
 author_bio_link: /team/andrew-horton.html
 prev_slug: the-great-geo-patriation
+next_slug: the-vanished-rear
 featured: false
 ---
 For generations, citizens trusted governments because governments possessed the power to act. States held borders, secured infrastructure, enforced laws and answered crises, and when things went wrong citizens knew who was responsible. That bargain underpins every successful democracy, and it is beginning to weaken. Cloud platforms, satellite constellations, industrial control systems, undersea cables and the infrastructure of artificial intelligence have become as strategically important as ports, railways and power stations once were, yet governments often control neither their operation nor their continuity. **The state keeps the title deeds. Someone else holds the keys.**
