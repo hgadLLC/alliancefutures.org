@@ -9,9 +9,9 @@ permalink: "/embassy-monitors/week-{{ week }}.html"
                 <nav class="breadcrumb">
                     <a href="/">Home</a> <span>/</span>
                     <a href="/embassy-monitors/">Embassies Monitor</a> <span>/</span>
-                    <span>Week {{ week }}</span>
+                    <span>{{ week_label or "Week " + week }}</span>
                 </nav>
-                <h1>PRC Pacific Embassies Monitor: <em>Week {{ week }}</em></h1>
+                <h1>PRC Pacific Embassies Monitor: <em>{{ week_label or "Week " + week }}</em></h1>
                 <p>{{ date | dateLong }} &ndash; {{ date_end | dateShort }}</p>
             </div>
         </div>
@@ -29,7 +29,7 @@ permalink: "/embassy-monitors/week-{{ week }}.html"
 
                 <div class="monitor-meta">
                     <div class="monitor-meta-info">
-                        <div class="monitor-meta-date">Week {{ week }} &mdash; {{ date | dateLong }} &ndash; {{ date_end | dateShort }}</div>
+                        <div class="monitor-meta-date">{{ week_label or "Week " + week }} &mdash; {{ date | dateLong }} &ndash; {{ date_end | dateShort }}</div>
                     </div>
                     {%- if pdf %}
                     <a href="{{ pdf }}" class="monitor-download" download>

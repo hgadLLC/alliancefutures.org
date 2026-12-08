@@ -7,6 +7,7 @@ title: "Adeang Shops for a Cantilever &mdash; Last Week in the Pacific"
 description: "Naoero President David Adeang meets CPPCC Chairman Wang Huning in Beijing and hears pitches from Chinese firms, including a Shenzhen telecom integrator presenting a phosphate ship-loading cantilever; Xi Jinping meets PNG Prime Minister Marape in Shenzhen; and Ambassador Yao Fei holds a Fifth Plenum symposium for Kiribati&rsquo;s ruling party. November 16 to November 22, 2026."
 pdf: /embassy-monitors/pdfs/embassy-monitor-week-41.pdf
 prev_week: 40
+next_week: 42
 authors: [jonah-bock]
 categories: [embassies-monitor]
 featured: false
